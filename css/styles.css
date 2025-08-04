@@ -1,9 +1,8 @@
 body {
   background: linear-gradient(
-    65.4deg,
-    rgb(56, 248, 249) -9.1%,
-    rgb(213, 141, 240) 48%,
-    rgb(249, 56, 152) 111.1%
+    109.6deg,
+    rgb(253, 199, 141) 11.3%,
+    rgb(249, 143, 253) 100.2%
   );
 }
 h1 {
@@ -14,5 +13,6 @@ h1 {
 }
 footer a {
   margin: 0 15px;
-  color: bisque;
+  color: blueviolet;
+  font-size: 20px;
 }
