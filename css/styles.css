@@ -1,0 +1,18 @@
+body {
+  background: linear-gradient(
+    65.4deg,
+    rgb(56, 248, 249) -9.1%,
+    rgb(213, 141, 240) 48%,
+    rgb(249, 56, 152) 111.1%
+  );
+}
+h1 {
+  text-align: center;
+}
+.picture {
+  width: 500px;
+}
+footer a {
+  margin: 0 15px;
+  color: bisque;
+}
